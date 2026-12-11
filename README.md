@@ -1,7 +1,7 @@
 
-<div align="center">
+<div align="left">
 
-# FATANEH FARAHANI
+# Hi, I'm Fataneh Farahani 👋 
 
 ### AI Researcher | Computer Engineer
 
